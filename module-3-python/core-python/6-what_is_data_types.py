@@ -101,6 +101,53 @@ print("-------set:---------")
 # set is also a datatype of python
 # set is also stored data inside of {}
 # ex -> {"a","b","c",284,28.5,True}
+# set provides immutable data can not be changed
+# set don't have any index values
+# each times of set will be shuffled
 employee={"a","b","c",284,28.5,True}
 print(employee)
 print(type(employee))
+
+print("-------string:---------")
+# string is a set of character
+# string is stored data inside of '' or "" quotation
+# string is provides mutable data can be changed
+
+str1='102334'
+str2="106.5656"
+str3="hello abc"
+print(str1)
+print(type(str1))
+
+print(str2)
+print(type(str2))
+
+print(str3)
+print(type(str3))
+
+# string litrals
+str="""
+hi i am abc
+i am 20 years old
+i have done bca
+"""
+print(str)
+
+str="i am abc \n i am 20 years old"
+print(str)
+
+print("---------string formatter-------------")
+# string formatter is able to print any type of data in string
+# string formatter is denoted by f"{}"
+age=20
+name="abc"
+dep="it"
+salary=115000.85
+res=f"{age}{name}{dep}{salary}"
+print(res)
+
+print("-----------w.a.p. to check conditional expression in one line------------")
+# age=18   # or 
+age=int(input("enter your age:"))
+res="adult" if age>=18 else "child"
+print("i am now:",res)
