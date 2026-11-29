@@ -1,0 +1,2 @@
+tuple is imutable object it is a data types of python.
+tuple are defined by () bracket.
