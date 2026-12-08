@@ -1,0 +1,30 @@
+[
+    {
+        "id": 101,
+        "name": "radha",
+        "age": 20,
+        "department": "it",
+        "course": "bca"
+    },
+    {
+        "id": 102,
+        "name": "rim",
+        "age": 21,
+        "department": "it",
+        "course": "bsc it"
+    },
+    {
+        "id": 103,
+        "name": "ram",
+        "age": 25,
+        "department": "managment",
+        "course": "bba"
+    },
+    {
+        "id": 104,
+        "name": "ravan",
+        "age": 30,
+        "department": "tech",
+        "course": "development"
+    }
+]
